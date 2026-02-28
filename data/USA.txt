@@ -1,0 +1,40 @@
+Artificial Intelligence is one of the most powerful technologies of the present era and represents a major opportunity to strengthen United States national security through responsible innovation.
+Such innovation must be lawful, accountable, and aligned with democratic values, including the protection of human rights, civil rights, civil liberties, privacy, and public safety.
+AI systems used by the U.S. Government must be designed and deployed in ways that ensure government personnel can maintain trust and confidence in their operation.
+The deployment of AI in national security contexts must not undermine public trust in U.S. national security institutions.
+All AI-enabled uses of force and decision-making must comply with applicable domestic law, international humanitarian law, human rights law, and existing U.S. government frameworks for responsible AI use.
+
+The Framework to Advance AI Governance and Risk Management in National Security establishes guidance for governance and risk management practices concerning AI used within National Security Systems.
+The Framework operationalizes directives contained in the National Security Memorandum on advancing U.S. leadership in AI and fostering safety, security, and trustworthiness in AI systems.
+The Framework supports continued efforts to uphold human rights, civil rights, civil liberties, privacy, and safety while respecting the President¡¯s constitutional authority as commander-in-chief.
+Military applications of AI must remain accountable within a responsible human chain of command and control during all operations.
+AI use in military contexts must adhere to the principles articulated in the Political Declaration on Responsible Military Use of Artificial Intelligence and Autonomy announced in November 2023.
+
+The AI Framework is structured around four primary pillars designed to govern high-risk national security uses of AI.
+The first pillar requires the identification of prohibited and high-impact AI use cases based on risks to national security, democratic values, international norms, individual rights, or federal personnel.
+The second pillar mandates sufficiently robust minimum risk management practices for high-impact AI systems, including comprehensive pre-deployment risk assessments.
+The third pillar establishes requirements for cataloguing and continuous monitoring of high-impact AI applications.
+The fourth pillar requires effective training, oversight, and accountability mechanisms to govern AI deployment within national security contexts.
+
+The AI Framework complements but does not replace OMB Memorandum M-24-10, and all federal AI use must be governed by one of these instruments.
+The Framework applies specifically to AI used as a component of National Security Systems and covers both newly developed and existing AI systems procured or deployed by the U.S. Government.
+The scope of the Framework extends to system functionality that relies on AI rather than to entire information systems that merely incorporate AI components.
+Updates to the Framework must follow formal National Security Council governance processes to ensure oversight and coordination.
+
+Federal agencies are prohibited from deploying AI in any manner that violates domestic or international legal obligations or that poses unacceptable risk levels.
+AI must not be used to profile, target, or track individuals solely based on their exercise of constitutionally protected rights such as freedom of expression, association, or assembly.
+AI must not be used to unlawfully suppress free speech, restrict access to legal counsel, or burden other protected civil liberties.
+AI systems must not unlawfully disadvantage individuals on the basis of ethnicity, national origin, race, sex, gender, gender identity, sexual orientation, disability status, or religion.
+AI may not be used to detect, measure, or infer an individual¡¯s emotional state except where there is a lawful and justified purpose, such as supporting the health of consenting government personnel.
+AI systems must not infer sensitive characteristics such as religion, ethnicity, race, sexual orientation, disability status, gender identity, or political identity solely from biometric data.
+AI systems must not independently determine collateral damage or casualty estimates prior to kinetic military action without rigorous lifecycle testing and meaningful oversight by trained personnel exercising appropriate judgment.
+AI may not be used to render final determinations regarding immigration classification, asylum status, or admission into the United States without appropriate human review.
+Reports or intelligence analyses generated solely from AI outputs must not be disseminated without clear warnings that they are based exclusively on automated outputs.
+AI systems must not remove a human decision-maker from actions critical to informing or executing presidential decisions concerning nuclear weapons employment.
+
+Certain military, intelligence, or defense-related AI applications may significantly advance national security objectives while simultaneously introducing substantial risks.
+Risks may arise from system failure, degraded performance, misuse outside intended contexts, or unanticipated operational consequences.
+High-impact AI uses are defined as applications whose outputs serve as a principal basis for decisions or actions that could materially affect national security, international norms, democratic governance, or individual rights.
+Agencies must evaluate all existing and proposed AI deployments to determine whether they qualify as high-impact under this definition.
+Department Heads retain authority to designate additional prohibited or high-impact categories based on mission-specific requirements and must maintain public lists of such categories with classified annexes where necessary.
+These oversight lists must be provided to the Assistant to the President for National Security Affairs to ensure centralized national security coordination.

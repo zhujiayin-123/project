@@ -1,0 +1,54 @@
+Artificial intelligence is undergoing rapid technological advancement led by generative AI, and by 2025 emerging technologies such as autonomous AI agents capable of executing business operations and physical AI systems operating robots in real-world environments are expanding its scope.
+AI is becoming indispensable for sustainable global development because it enhances efficiency across industries, enables scientific discovery, amplifies human creativity, and is increasingly embedded in everyday activities such as commerce, travel planning, and document drafting.
+
+Governments and private sectors worldwide increasingly treat AI as a determinant of industrial competitiveness and national security, resulting in intensified global competition over technological leadership.
+Although Japan possesses strong technological foundations, AI adoption in daily work and life remains limited compared with other major economies, and investment and development gaps are widening.
+
+Japan faces structural social challenges including acute regional labor shortages, demographic decline, stagnant wages, and insufficient domestic investment, all of which heighten the urgency of AI utilization.
+In a field where basic research and social implementation are closely interconnected, insufficient real-world deployment has become a bottleneck constraining Japan’s AI advancement.
+To address this constraint, Japan seeks to promote AI utilization and research simultaneously through a comprehensive national strategy centered on AI-driven structural transformation and value creation.
+
+Beyond productivity improvements, AI is expected to generate new businesses and markets, contribute to inclusive growth, and help resolve long-standing economic and social challenges.
+AI applications in healthcare, disaster management, and public safety are anticipated to enhance quality of life while strengthening resilience.
+As a dual-use technology, AI also contributes to advanced national security capabilities and international peacebuilding initiatives.
+
+Japan’s AI innovation strategy emphasizes unlocking latent national potential by cultivating high value-added industries and human resources domestically while promoting international expansion to reduce digital trade deficits.
+A combined domestic and international approach seeks to restore and project Japan’s globally respected value of trustworthiness through the development of Trustworthy AI.
+
+Across workplaces and industries, AI applications will be implemented to address concrete operational challenges, with accumulated experience transformed into structured data that supports continuous model improvement.
+Through open model development, research into physical AI, and AI-driven operational research and development, Japan aims to establish global leadership anchored in Trustworthy AI principles.
+Coordination with international partners will promote diverse AI innovations while maintaining a foundation of reliability and safety.
+
+The global AI competitive landscape is shifting toward industry-specific applications that deliver measurable value alongside foundational model investment.
+Although Japan lags in investment scale compared with leading economies, its diversified industrial base provides opportunities to develop competitive advantages through reliable and high-quality AI deployment.
+
+Japan intends to shift from passive utilization to proactive development by embedding Trustworthy AI across society and leveraging high-quality industrial, healthcare, and research data supported by advanced communications infrastructure.
+AI systems designed to address domestic structural challenges are expected to generate transferable solutions applicable to global problems.
+
+AI deployment also introduces technical risks such as erroneous outputs and hallucinations, as well as social risks including discrimination, bias, criminal misuse, excessive dependence, privacy infringement, intellectual property violations, environmental burdens, and misinformation.
+National security risks such as cyberattacks further complicate governance, contributing to public anxiety regarding AI expansion.
+To foster experimentation while maintaining public confidence, risks must be systematically identified, transparently managed, and mitigated through frameworks emphasizing fairness, accountability, and safety.
+The embodiment of Safe and Secure Trustworthy AI is essential to establishing societal acceptance and sustaining innovation.
+
+Japan aims to become the most AI-friendly country in the world by balancing investment in risk management with growth-oriented investment in innovation.
+A human-centered AI society requires continuous collaboration between people and intelligent systems while respecting individual dignity and rights.
+The government will implement the Artificial Intelligence Basic Plan under the AI Act to guide coordinated and sustained policy execution.
+
+Routine AI utilization will be promoted across sectors, encouraging citizens of all generations to adopt experimental mindsets while improving understanding of AI benefits and risks.
+Government institutions will lead by embedding AI into administrative workflows, establishing secure generative AI environments, ensuring transparent procurement processes, and enabling all employees to enhance productivity through AI tools.
+Managerial leadership will play a critical role in mainstreaming AI adoption across public institutions.
+
+Local governments facing resource constraints will introduce AI to sustain administrative services and stimulate regional innovation ecosystems, including startup development and pilot implementation programs.
+AI utilization priorities include addressing labor shortages, strengthening disaster response and infrastructure safety, advancing security technologies, and enabling new industry creation.
+Institutional reforms will increasingly assume AI integration as a structural premise, supported by strategic data accumulation, cross-organizational sharing, and public-private collaboration with strong data security safeguards.
+
+Japan will strengthen its domestic AI ecosystem through investment in data centers, foundation models, application development, semiconductors, cloud infrastructure, communication networks, and stable energy supply.
+International expansion strategies will enhance competitiveness while safeguarding technological sovereignty and national security.
+Energy-efficient foundation models will support Japan’s transition toward a Technology-Driven Nation and contribute to Green Transformation objectives.
+
+Open innovation policies will attract leading domestic and international talent while leveraging high-quality data to elevate national AI development capabilities.
+A virtuous cycle between development and implementation will cultivate practical AI professionals capable of immediate deployment.
+Strategic emphasis will be placed on physical AI and AI for Science, supported by advancements in data preparation, model development, evaluation systems, and governance frameworks necessary to realize Trustworthy AI at scale.
+
+Accelerated investment in computing infrastructure, semiconductors, data centers, cloud environments, communication networks, and power supply resilience will position AI as a long-term growth engine for the Japanese economy.
+Public and private sectors will coordinate sustained research, development, and infrastructure investment to ensure that AI-driven innovation underpins national competitiveness in the coming decades.

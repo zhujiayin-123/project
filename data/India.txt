@@ -1,0 +1,50 @@
+AI refers to the ability of machines to perform cognitive tasks like thinking, perceiving, learning, problem solving and decision making.
+Initially conceived as a technology that could mimic human intelligence, AI has evolved in ways that far exceed its original conception.
+With incredible advances made in data collection, processing and computation power, intelligent systems can now be deployed to take over a variety of tasks, enable connectivity and enhance productivity.
+As AI¡¯s capabilities have dramatically expanded, so has its utility in a growing number of fields.
+The truly transformative nature of the technology, combined with the nascent stage of its adoption worldwide, provides India with an opportunity to define its own brand of AI leadership.
+AIforAll, the brand proposed for India, implies inclusive technology leadership where the full potential of AI is realised in pursuance of the country¡¯s unique needs and aspirations.
+The strategy should strive to leverage AI for economic growth, social development and inclusive growth, and position India as a ¡°Garage¡± for emerging and developing economies.
+While AI has the potential to provide large incremental value across a wide range of sectors, adoption to date has been driven primarily from a commercial perspective.
+Technology disruptions like AI are once-in-a-generation phenomena, and large-scale national adoption strategies must strike a balance between narrow financial impact and the greater societal good.
+NITI Aayog has identified five sectors expected to benefit most from AI in solving societal challenges.
+Healthcare can benefit from increased access and affordability of quality services.
+Agriculture can achieve enhanced farmers¡¯ income, increased productivity and reduced wastage.
+Education can improve access and overall quality of learning.
+Smart Cities and Infrastructure can enable efficient connectivity for the growing urban population.
+Smart Mobility and Transportation can promote safer transport systems and reduce traffic congestion.
+To reap the benefits of deploying AI at scale, the report identifies several barriers to achieving AIforAll goals.
+These barriers include a lack of broad-based AI research and application expertise.
+There is also an absence of enabling data ecosystems and limited access to high-quality intelligent data.
+High resource costs and low awareness further constrain AI adoption.
+Privacy and security issues persist, including the lack of formal data anonymisation regulations.
+There is also insufficient collaborative AI adoption and application across sectors.
+Superior research capabilities are the cornerstone of emerging technology leadership and require strength in both core and applied research.
+Despite recent efforts, AI research in India remains in its infancy and requires large-scale, coordinated and collaborative interventions.
+The paper proposes a two-tiered research structure.
+Centres of Research Excellence will focus on core research and pushing technological frontiers.
+International Centres of Transformational AI will focus on application-based research with strong private sector collaboration.
+An umbrella organisation will guide research efforts through socio-economic analysis and global advancement studies.
+Additional research components include pursuing moonshot projects, establishing a CERN-like agency for AI, and building shared AI computing infrastructure.
+As technology disrupts employment structures, workforce skilling and reskilling become integral to AI adoption.
+There is a need to reskill the existing workforce and develop future talent aligned with evolving job market demands.
+Decentralised teaching mechanisms involving private sector and educational institutions can provide recognised certifications for AI skills training.
+Job creation in new areas such as data annotation can absorb workers displaced by automation.
+AI adoption across startups, private enterprises, public sector undertakings and government can unlock potential through a virtuous supply-demand cycle.
+A marketplace model can address AI development barriers by enabling market discovery of pricing and optimal technological approaches.
+A three-pronged National AI Marketplace can focus on data collection and aggregation, data annotation and deployable AI models.
+For accelerated adoption, the government must act as a catalyst by supporting partnerships, providing infrastructure access, fostering innovation and creating demand for AI solutions.
+As AI permeates daily life and business operations, ethical, privacy and security concerns emerge, often framed through the principles of Fairness, Accountability and Transparency.
+A consortium of Ethics Councils within each Centre of Research Excellence can ensure standardised ethical practices in AI development.
+Data is a primary driver of AI systems, making proper data governance, privacy and security protection essential.
+Key data challenges include non-consensual usage, individual identification risks, selection bias, discrimination and data aggregation asymmetries.
+The report recommends establishing data protection frameworks, sector-specific regulations and adopting international data standards.
+India also requires a robust intellectual property framework to support AI-driven innovation.
+Applying traditional patent law to AI applications remains challenging due to the distinctive role of data and algorithmic development.
+Proposed measures include establishing IP facilitation centres and training IP authorities, judiciary members and tribunals in AI-related matters.
+The AI strategy aims to guide inevitable technological change toward faster and more equitable impact as the AI ecosystem evolves.
+Critical societal questions include ethical data management, bridging the digital divide and identifying innovations worthy of public investment.
+Open discussion of these issues is essential to ensure that AI advances contribute to societal well-being.
+Significant AI policy activity has occurred globally in recent years.
+Countries including the United States, the United Kingdom, France, Japan and China have launched national AI initiatives.
+For India to establish AI leadership, it must release a comprehensive strategy paper and launch an ambitious programme to secure its position in this transformational era.

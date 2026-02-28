@@ -1,0 +1,45 @@
+Australia is an active and influential participant in the global artificial intelligence ecosystem, consistently performing strongly in research and innovation relative to its population size.
+After adjusting for population, Australia ranks third globally in the use of advanced AI tools such as Claude, reflecting high levels of technological adoption.
+In 2024, Australia attracted 10 billion dollars in data centre investment, making it the second-largest global destination for such investment after the United States.
+Australia¡¯s AI industry includes more than 1,500 companies driving innovation across the country.
+The nation produces 1.9 percent of global AI research publications, a share that exceeds its proportion of global population and GDP.
+Australian AI research spans core computer science as well as applied disciplines including medicine, environmental science, agriculture, and the social sciences.
+In 2024, Australia attracted 700 million dollars in private investment into AI firms, while demand for AI-skilled workers has tripled since 2015.
+These trends indicate that AI is already reshaping Australia¡¯s economy and society, presenting both substantial opportunities and significant policy challenges.
+
+Realising the benefits of AI requires deliberate, coordinated, and forward-looking government action.
+The National AI Plan outlines how the government intends to support the transition toward an AI-enabled economy that is more competitive, productive, and resilient.
+The plan aims to attract and channel private investment into AI technologies while establishing policy settings that support effective and responsible adoption.
+At the same time, the government commits to proactively identifying and mitigating potential harms associated with AI deployment.
+The overarching objective is to ensure that AI delivers tangible and widely distributed benefits for all Australians.
+Within this framework, artificial intelligence refers broadly to machine-based systems that generate outputs such as predictions, content, recommendations, or decisions, consistent with the OECD definition.
+AI systems may vary in their levels of autonomy and adaptability following deployment, which has implications for governance and oversight.
+
+The National AI Plan is structured around three interconnected strategic goals.
+The first goal, capturing the opportunity, focuses on strengthening investment in digital and physical infrastructure necessary for AI development and deployment.
+This includes expanding high-speed connectivity, developing advanced data centres, and supporting researchers and businesses to lead innovation.
+The second goal, spreading the benefits, seeks to ensure that the advantages of AI adoption are shared across society rather than concentrated among a limited group of actors.
+Policy attention is directed toward small and medium enterprises, regional communities, and groups at risk of digital exclusion.
+Ensuring that workers share fairly in productivity gains from AI requires sustained investment in digital and AI skills development, workforce transition support, and improvements in public services.
+The third goal, keeping Australians safe, emphasises the need for robust legal, regulatory, and ethical frameworks to manage emerging risks.
+The government will review and adapt legislation where necessary and establish an AI Safety Institute to strengthen oversight capabilities.
+International cooperation will address cross-border risks such as algorithmic bias and privacy breaches, while promoting responsible innovation standards.
+The plan is designed to evolve over time, with policies adapting to technological advances and emerging risk profiles.
+
+As steward of the National AI Plan, the Australian Government will provide national leadership and coordination across AI development, adoption, and governance.
+It will ensure that appropriate policies, infrastructure, and workforce capabilities are in place to sustain long-term competitiveness.
+The government will create conditions that attract both domestic and international investment into Australia¡¯s AI ecosystem.
+Collaboration with state and territory governments will be strengthened to ensure coherent national implementation.
+Responsible AI practices will be promoted to build and maintain public trust.
+Engagement with unions, businesses, and civil society will support equitable distribution of AI-driven benefits.
+Partnerships with industry and the technology sector will expand access to AI training programmes and recognised credentials.
+International engagement will enhance innovation capability and promote trusted technologies throughout the region.
+Australia will also contribute to the development of international norms that align with its national interests and democratic values.
+
+The National AI Plan adopts an iterative and adaptive implementation approach that reflects the evolving nature of AI technologies.
+Progress will be monitored using evidence-based methods informed by national data sources and sector-specific reporting.
+Stakeholder feedback mechanisms will support continuous improvement of policy design and delivery.
+Indicators will track AI adoption, workforce skills development, and the uptake of responsible AI practices across sectors.
+Data inputs may include statistics from the Australian Bureau of Statistics and labour market insights from Jobs and Skills Australia.
+Analytical tools such as the National AI Centre AI Adoption Tracker and the National AI Ecosystem Report will inform evaluation processes.
+Evidence gathered through these mechanisms will guide refinement of the plan and enable policy frameworks to respond flexibly to urgent or unforeseen challenges.

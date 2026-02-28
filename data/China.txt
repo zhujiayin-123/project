@@ -1,0 +1,58 @@
+The term ¡°1¡± refers to major next generation artificial intelligence projects that focus on foundational theory and forward-looking planning of key generic technologies.
+These projects advance research in big data intelligence, cross-media perceptual computing, hybrid augmented intelligence, swarm or group intelligence, coordinated control and decision-making systems, and knowledge computing engines.
+Research efforts also include cross-media analytic reasoning technologies, open-source AI sharing frameworks, autonomous control systems, and new architectures for hybrid augmented intelligence.
+In addition to technological innovation, these initiatives continuously analyze global AI development trends and examine the socioeconomic impacts of AI advancement along with corresponding policy responses.
+
+The term ¡°N¡± refers to AI research and development initiatives deployed under related national plans that complement and coordinate with major next generation AI technology projects.
+These initiatives integrate theoretical research, technological breakthroughs, and product commercialization in order to strengthen the overall AI innovation ecosystem.
+Priority areas include AI software and hardware development in core electronic components, high-end chips, foundational software, and integrated circuit equipment.
+Coordination is strengthened with other Technology Innovation 2030 projects, accelerating research in brain science, brain-inspired computing, quantum information, and quantum computing.
+National programs also promote intelligent manufacturing, robotics, big data integration, and high-performance computing to support advanced AI applications.
+The National Natural Science Foundation of China supports interdisciplinary research and independent scientific exploration in AI-related domains.
+Large-scale national projects, including deep-sea research facilities and health security initiatives, incorporate AI application demonstrations to showcase practical integration.
+AI foundational theories and generic technologies developed under national programs are expected to be shared openly to encourage broader innovation.
+
+The development of artificial intelligence requires the establishment of comprehensive legal frameworks, regulatory systems, and ethical norms that both promote innovation and manage risk.
+Legal research should clarify civil and criminal liability in AI applications while strengthening privacy protection, intellectual property rights, and information security safeguards.
+A traceability and accountability system must be created to define clearly the legal status, rights, obligations, and responsibilities of AI-related entities.
+Research into AI behavioral science and ethics should support the creation of a multilevel ethical assessment structure governing human-machine coordination.
+Moral standards and professional codes of conduct for AI designers and developers must be formulated to guide responsible innovation.
+Risk-benefit assessment mechanisms and emergency response systems should be strengthened to manage complex AI deployment scenarios.
+International cooperation in AI governance should expand to address global challenges, including safety regulation, ethical risks, and broader societal concerns.
+Collaboration on international legal and regulatory standards should be pursued to align governance responses to shared technological developments.
+
+Policy systems supporting AI industry development must be continuously improved to create favorable innovation conditions.
+Financial and tax incentives should support small, medium-sized, and start-up enterprises engaged in AI development.
+Tax deductions for research and development activities should stimulate sustained technological advancement.
+Data governance frameworks must strengthen both data sharing and data protection, including pilot programs that enable responsible public statistics sharing.
+Public data resources should be leveraged to maximize commercial value and social benefit while maintaining security and privacy protections.
+Adaptive regulatory systems should support AI applications in sectors such as education, healthcare, insurance, and social assistance.
+Social challenges emerging from AI-driven economic transformation must be proactively addressed through coordinated policy responses.
+
+A comprehensive AI technology standards and intellectual property protection system should be established to support sustainable industry growth.
+Research into AI standardization frameworks should emphasize principles of safety, usability, interoperability, and traceability.
+Standards covering generic technologies, industrial applications, cybersecurity, and privacy protection should be progressively developed and refined.
+AI enterprises should be encouraged to participate actively in international standard-setting processes to enhance global competitiveness.
+Technological standards should facilitate the international application of AI products and services.
+Intellectual property protection mechanisms must be strengthened, including the creation of an AI public patent pool to promote technology diffusion and reduce innovation barriers.
+
+An integrated AI safety regulation and evaluation system must be constructed to address emerging risks.
+Research into AI impacts on national security, confidentiality, and critical infrastructure resilience should be expanded.
+Comprehensive safety prevention frameworks should integrate human oversight, technological safeguards, and managerial controls.
+Early warning mechanisms and monitoring systems should be established to track AI safety risks and development trajectories.
+Risk assessment and forward-looking prevention strategies must guide regulatory design to anticipate potential disruptions.
+An open and transparent AI monitoring system should operate within a two-level accountability structure overseeing AI deployment.
+Industrial self-regulation should complement government oversight, and misconduct such as data abuse, privacy violations, and unethical behavior must be strictly controlled.
+
+AI workforce development strategies must respond to structural employment transformation driven by intelligent technologies.
+Research into changing employment patterns and skill requirements should inform the creation of lifelong learning systems aligned with the intelligent economy.
+Higher education institutions and vocational schools should expand AI-related curricula and professional training programs.
+Workers¡¯ technical capabilities should be upgraded to meet the demands of increasingly high-skilled and technology-intensive occupations.
+
+Public engagement and AI literacy initiatives should be widely implemented to strengthen societal understanding of intelligent technologies.
+Science and technology professionals should promote AI awareness and improve public application capacity.
+AI education should be introduced progressively in primary and secondary schools, including expanded programming instruction.
+Social organizations should participate in developing and distributing educational programming tools to broaden access.
+AI research platforms and facilities may be opened to the public when appropriate to enhance transparency and participation.
+Competitions, innovation challenges, and creative activities should encourage youth engagement and technological exploration.
+Scientists and researchers should actively contribute to public education initiatives to build an informed and technologically capable society.

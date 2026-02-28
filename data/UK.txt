@@ -1,0 +1,44 @@
+Artificial Intelligence is the fastest growing deep technology in the world, with the potential to transform industries, drive economic growth, and reshape all areas of life.
+The United Kingdom positions itself as a global AI superpower, combining research excellence, global talent attraction, and a progressive regulatory and business environment.
+
+The UK¡¯s AI development was strengthened by the 2017 Industrial Strategy, which aimed to establish the country as a global centre for AI innovation.
+In 2018, the government and the AI ecosystem agreed on a nearly one billion pound AI Sector Deal to reinforce the UK¡¯s leadership in AI technologies.
+
+The National AI Strategy represents a step change in ambition, recognising AI¡¯s capacity to increase resilience, productivity, economic growth, and innovation across both private and public sectors.
+The strategy prepares the UK for the next decade based on three structural assumptions about global AI competition.
+
+The first assumption is that access to talent, data, compute, and finance will determine strategic advantage in AI, and these resources are subject to intense global competition.
+The second assumption is that AI will become mainstream across the economy, requiring active measures to ensure all sectors and regions benefit from adoption.
+The third assumption is that governance and regulatory systems must evolve rapidly to balance innovation, competition, safety, security, and citizen rights.
+
+The UK National AI Strategy therefore pursues three overarching objectives.
+The first objective is to invest in the long-term needs of the AI ecosystem to sustain leadership as a science and AI superpower.
+The second objective is to support the transition to an AI-enabled economy and ensure that innovation benefits all sectors and regions of the country.
+The third objective is to establish effective domestic and international AI governance frameworks that encourage innovation and investment while protecting fundamental values.
+
+Achieving these goals depends on broad public trust and the engagement of diverse societal perspectives.
+
+In the short term, the government will strengthen foundational enablers of the AI ecosystem by improving data availability across the economy and consulting on a National Cyber-Physical Infrastructure Framework.
+It will expand AI, data science, and digital skills programmes through national education initiatives, including Skills Bootcamps and school-level AI curricula.
+The government will also initiate sector-specific AI strategies in health, social care, and defence, while clarifying approaches to copyright, patents, and AI assurance standards.
+Short-term governance efforts will include defining the role of data protection in AI regulation and developing a coordinated cross-government international AI engagement strategy.
+
+In the medium term, the UK will evaluate workforce skill requirements for AI adoption in business settings and adjust national training provision accordingly.
+It will assess the funding challenges faced by AI scale-ups and review national compute capacity to support AI research, commercialisation, and deployment.
+Talent attraction will be reinforced through updated visa regimes designed to attract leading global AI researchers and entrepreneurs.
+The government will encourage broader AI diffusion across the economy, including lower-maturity sectors, and align innovation missions with AI capabilities.
+International cooperation will be expanded through bilateral and multilateral R&D partnerships, including implementation of the US¨CUK Declaration on AI R&D cooperation.
+Medium-term governance reforms will include publishing a pro-innovation White Paper on AI regulation, conducting in-depth analysis of algorithmic transparency, piloting an AI Standards Hub, and strengthening horizon-scanning functions to monitor AI safety risks.
+
+In the long term, the UK will review semiconductor supply chain resilience to support domestic AI capabilities and national security.
+The government will expand access to open and machine-readable public datasets suitable for AI model development.
+A new National AI Research and Innovation Programme will align funding streams across UK Research and Innovation and reinforce the broader ecosystem.
+Diversity in AI talent development will be supported through PhD programmes, conversion courses, and industry-funded masters programmes.
+The government will balance openness to international investment with national security protections under the National Security and Investment Act.
+Trade agreements will incorporate emerging technology provisions, including AI-related commitments.
+Joint programmes between the Office for AI and UKRI will stimulate AI adoption in high-potential sectors with lower levels of maturity.
+Long-term investment will prioritise trustworthiness, transparency, adoptability, and safety of AI systems.
+Cross-government coordination will identify strategic national challenges where AI can deliver catalytic impact.
+The UK will deepen engagement in global AI standardisation processes and invest in multilateral initiatives such as the Global Partnership on AI to shape governance in line with national values.
+Collaboration with research institutions, including The Alan Turing Institute, will strengthen public sector guidance on AI ethics and safety.
+Partnerships with national security and defence communities will assess how public sector actions can responsibly advance AI capabilities while mitigating catastrophic risks.

@@ -1,0 +1,49 @@
+Generative AI has captured the world¡¯s imagination while holding both transformative potential and significant risks.
+Building a trusted ecosystem is critical because it enables confidence, preserves innovation space, and supports harnessing AI for the Public Good.
+
+AI has been developing for many years, and earlier systems are often referred to as traditional AI.
+To promote responsible use of traditional AI, Singapore released the first version of the Model AI Governance Framework in 2019 and updated it in 2020.
+
+The advent of generative AI has reinforced existing risks such as bias, misuse, and lack of explainability, while introducing new risks including hallucination, copyright infringement, and value misalignment.
+These governance concerns were highlighted in the June 2023 Discussion Paper on Generative AI.
+Existing governance frameworks must therefore be reviewed to sustain a broader trusted ecosystem while balancing user protection and innovation.
+International discussions have similarly addressed accountability, copyright, and misinformation issues.
+
+Generative AI governance issues are interconnected and require a holistic policy approach rather than a single regulatory intervention.
+The Model AI Governance Framework for Generative AI proposes a systematic and balanced strategy to address risks while facilitating continued innovation.
+All key stakeholders, including policymakers, industry, researchers, and the public, share responsibility for fostering a trusted AI ecosystem.
+The Framework identifies nine governance dimensions that must be considered collectively.
+
+Accountability incentivises actors across the AI development chain to remain responsible to end-users despite the complexity of multi-layered technology stacks.
+Because responsibility allocation can be unclear in generative AI systems, practical parallels can be drawn from cloud and software development accountability structures.
+
+Data is a foundational component of model development, and data quality directly influences model output reliability.
+Trusted data sources are essential, particularly where personal data and copyrighted materials are involved.
+Governance approaches must provide business clarity, ensure fair treatment, and adopt pragmatic solutions for contentious data use.
+
+Trusted development and deployment practices are central to AI-driven innovation.
+Although end-users often lack visibility into model construction, meaningful transparency regarding baseline safety measures and evaluation practices is necessary.
+Industry adoption of best practices and food-label style disclosure mechanisms can enhance long-term trust and safety awareness.
+
+Incident reporting is essential because no AI system is completely foolproof.
+Structured monitoring, reporting, and remediation processes support timely risk mitigation and continuous system improvement.
+
+Testing and assurance mechanisms complement internal safeguards in building a trusted ecosystem.
+Third-party verification, similar to practices in finance and healthcare, can strengthen user confidence.
+The development of common AI testing standards is necessary to ensure consistency and quality across implementations.
+
+Security risks in generative AI extend beyond traditional software vulnerabilities because models introduce new threat vectors.
+Existing information security frameworks must be adapted, and new evaluation tools must be developed to address emerging AI-specific risks.
+
+Content provenance mechanisms are necessary because AI-generated content can amplify misinformation.
+Transparency regarding content origin, including digital watermarking and cryptographic provenance techniques, enables informed public consumption.
+
+Safety and alignment research remains incomplete relative to the expanding capabilities of generative models.
+Accelerated investment in research and global cooperation among AI safety institutes is necessary to align models with human intentions and values while keeping pace with commercial innovation.
+
+Responsible AI extends beyond mitigating harm and includes empowering people and businesses in an AI-enabled future.
+Democratising access to AI, strengthening public sector adoption, upskilling workers, and promoting sustainable AI development contribute to long-term societal benefit.
+
+As generative AI continues to evolve, global collaboration on policy approaches becomes increasingly important.
+The nine governance dimensions provide a shared basis for international dialogue grounded in accountability, transparency, fairness, robustness, and security.
+Building a trusted AI ecosystem requires coordinated efforts among governments, industry, researchers, and like-minded jurisdictions to ensure AI serves the Public Good and is embraced safely and confidently.

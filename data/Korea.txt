@@ -1,0 +1,39 @@
+Since the establishment of the Presidential Committee on the Fourth Industrial Revolution in November 2017, the Korean government has significantly expanded national support for the DNA framework, referring to Data, Network, and Artificial Intelligence.
+Between 2018 and 2019, the government introduced a coordinated series of strategic initiatives including the AI R&D Strategy, the Data Industry Activation Strategy, the System Semiconductor Strategy, the 5G+ Strategy, and the Manufacturing Renaissance Strategy, thereby laying a comprehensive policy foundation for AI-driven transformation.
+
+In October 2019, President Moon Jae-in announced the Presidential Initiative for AI, which aimed to elevate public awareness of AI as a decisive driver of the Fourth Industrial Revolution and to mobilize national capabilities for AI development.
+
+Korea possesses structural advantages in AI utilization, including the highest higher-education completion rate among young people in OECD countries, the highest global smartphone penetration rate, world-class ICT infrastructure, and global leadership in memory semiconductor market share.
+By concentrating national resources on these strengths, Korea seeks to narrow the gap with global AI leaders and accelerate technological catch-up.
+The government articulates a national vision and comprehensive action plan to achieve economic advancement and social progress through AI-driven civilizational transformation.
+
+Fundamental innovation in the AI era requires coordinated national capacity in which the private sector leads technological advancement, citizens serve as agents of change, companies drive competitiveness, and academia provides long-term strategic direction.
+Within this framework, the Korean government positions itself as a reliable enabler responsible for building industrial and social infrastructure, supporting private-sector innovation, cultivating human capital, and modernizing regulatory and legal systems for large-scale AI deployment.
+
+Recognizing broader challenges including industrial revitalization, social problem-solving, and people-centered innovation, the government organizes its national AI strategy around three pillars: strengthening the AI ecosystem, expanding AI utilization, and promoting human-centered AI.
+These pillars aim to secure world-class AI competitiveness, enhance economic and social vitality, and improve overall quality of life.
+
+A central component of the AI ecosystem strategy is the expansion of data supply and demand-generation systems aligned with private-sector needs, alongside securing large-scale high-performance computing resources.
+AI innovation clusters will be established across major national hubs to promote balanced regional development beyond traditional metropolitan centers.
+
+The government commits to full opening of public data held by public institutions in order to stimulate innovation in sectors such as autonomous driving and smart cities.
+For non-public data, including personal information, secure environments will be established to enable algorithm development while maintaining privacy protection, as demonstrated by the AI-based airport identification tracking project conducted between 2019 and 2022 using 90 million facial data records under controlled conditions.
+
+Ten big data platforms were established beginning in 2019 to expand data distribution and accessibility, while linkages between public big data centers and private organizations are being strengthened.
+The AI Hub platform will further expand AI training data and development infrastructure by providing datasets, software tools, and high-performance computing services.
+Sector-specific datasets including medical x-ray images, autonomous driving video, Korean speech recognition corpora, and text image datasets are being constructed and opened.
+By 2022, the government plans to construct 200 million datasets across 75 categories, including comprehensive Korean linguistic corpora developed between 2019 and 2022.
+
+Strategic cooperation through Official Development Assistance will strengthen partnerships with emerging countries in both the southern and northern hemispheres to secure scarce data resources and expand global collaboration.
+
+Public and private data maps are being integrated to support data production, distribution, and utilization, beginning with the construction of a national data map in April 2019.
+Central government agencies participated in 2019, municipalities and public institutions joined in 2020, and a private-sector data map is being integrated to form a unified national data infrastructure.
+A government-wide data platform will analyze and integrate decentralized public datasets to enhance coordination and policy effectiveness.
+
+The Fourth Industrial Revolution Committee will be restructured as an AI-oriented pan-government coordination body responsible for inter-ministerial collaboration, resource management, and oversight of implementation.
+The committee will conduct periodic inspections and evaluations, oversee follow-up plans, and facilitate public dialogue including sector-specific regulatory hackathons.
+Presidential strategic meetings will review ministry-level performance, encourage citizen participation, and publicly release evaluation outcomes to enhance transparency.
+
+Nine strategic priorities and 100 policy tasks across AI ecosystem development, AI utilization expansion, and human-centered AI will be incorporated into each ministry¡¯s annual implementation plans.
+Complementary national frameworks, including the National Strategy for Artificial Intelligence, the Digital Government Innovation Plan, and the Plan to Foster Advanced Sector Talent for the Future Society, provide integrated guidance for nationwide AI education, human resource development, industrial promotion, and cross-sectoral AI adoption.
+Ministries will prepare detailed action plans for AI talent cultivation, industry R&D promotion, and large-scale AI deployment, with progress reviewed through presidential-level strategic coordination mechanisms.
